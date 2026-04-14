@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Productivity-Final/static/css/main.537243c2.css",
+    "main.js": "/Productivity-Final/static/js/main.683fd90e.js",
+    "index.html": "/Productivity-Final/index.html",
+    "main.537243c2.css.map": "/Productivity-Final/static/css/main.537243c2.css.map",
+    "main.683fd90e.js.map": "/Productivity-Final/static/js/main.683fd90e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.537243c2.css",
+    "static/js/main.683fd90e.js"
+  ]
+}
